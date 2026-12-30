@@ -12,7 +12,7 @@
   <a href="https://github.com/bhavyam2468/min/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/bhavyam2468/min?style=flat-square&amp;labelColor=000&amp;color=333&amp;label=stars"></a>
 </p>
 
-<p align="center"><a href="https://youtu.be/JLni1dL2LF4"><b>Watch the film</b></a> (2:54)</p>
+<p align="center"><a href="https://youtu.be/JLni1dL2LF4"><b>Watch the film</b></a> (2:54) · <a href="https://min.thatguy.in"><b>min.thatguy.in</b></a></p>
 
 [![Home screens lying side by side, seen from low down](docs/images/tilted.webp)](https://youtu.be/JLni1dL2LF4)
 
