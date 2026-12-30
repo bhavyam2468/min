@@ -1,6 +1,16 @@
-<h1>min.</h1>
+<p align="center"><img src="docs/images/logo.svg" width="112" alt=""></p>
 
-A calm home screen for Android. The time, your things, and your own look. Everything else is one pull away.
+<h1 align="center">min.</h1>
+
+<p align="center">A calm home screen for Android. The time, your things, and your own look. Everything else is one pull away.</p>
+
+<p align="center">
+  <a href="https://github.com/bhavyam2468/min/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/bhavyam2468/min?style=flat-square&amp;labelColor=000&amp;color=333&amp;label=release"></a>
+  <a href="https://github.com/bhavyam2468/min#get-it"><img alt="Android 12 or newer" src="https://img.shields.io/badge/Android-12%2B-333?style=flat-square&amp;labelColor=000&amp;color=333&amp;logo=android&amp;logoColor=fff"></a>
+  <a href="https://github.com/bhavyam2468/min/actions/workflows/check.yml"><img alt="Check" src="https://img.shields.io/github/actions/workflow/status/bhavyam2468/min/check.yml?branch=main&amp;style=flat-square&amp;labelColor=000&amp;label=check"></a>
+  <a href="LICENSE"><img alt="Licence: GPL-3.0" src="https://img.shields.io/badge/licence-GPL--3.0-333?style=flat-square&amp;labelColor=000&amp;color=333"></a>
+  <a href="https://github.com/bhavyam2468/min/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/bhavyam2468/min?style=flat-square&amp;labelColor=000&amp;color=333&amp;label=stars"></a>
+</p>
 
 ![Home screens lying side by side, seen from low down](docs/images/tilted.webp)
 
