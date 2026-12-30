@@ -2,7 +2,7 @@
 
 <h1 align="center">min.</h1>
 
-<p align="center">A calm home screen for Android. The time, your things, and your own look. Everything else is one pull away.</p>
+<p align="center">Yet another android homeskin, but not "just" another. The time, your things, and your own look. Everything else is one pull away.</p>
 
 <p align="center">
   <a href="https://github.com/bhavyam2468/min/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/bhavyam2468/min?style=flat-square&amp;labelColor=000&amp;color=333&amp;label=release"></a>
