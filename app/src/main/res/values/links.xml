@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- where min asks for its latest version (GitHub's own answer about a release) -->
+    <string name="releases_url" translatable="false">https://api.github.com/repos/bhavyam2468/min/releases/latest</string>
+</resources>

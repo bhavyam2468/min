@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- min dev never updates itself to the real min. To try updates, serve a release from the computer: see CONTRIBUTING.md -->
+    <string name="releases_url" translatable="false">http://127.0.0.1:8765/latest.json</string>
+</resources>

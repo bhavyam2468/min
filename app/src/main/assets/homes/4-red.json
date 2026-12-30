@@ -1,0 +1,88 @@
+{
+ "title": "Red",
+ "hue": 26.5956,
+ "chroma": 0.12,
+ "light": 0.521,
+ "sat": 0.9858,
+ "radius": 0.5133,
+ "padX": 1.1,
+ "padY": -0.1478,
+ "font": 3,
+ "weight": 400,
+ "scale": 16,
+ "appStyle": 0,
+ "appSize": 2.4678,
+ "appAnchor": "0.0,0.0",
+ "clockSpec": {
+  "lines": [
+   [
+    {
+     "f": "Minute",
+     "form": 0,
+     "step": 12,
+     "w": 3,
+     "tone": "Text",
+     "tight": false
+    },
+    {
+     "f": "Hour",
+     "form": 1,
+     "step": 12,
+     "w": 1,
+     "tone": "Accent",
+     "tight": true
+    }
+   ]
+  ],
+  "font": 2,
+  "weight": 400,
+  "tracking": 0,
+  "spacing": 0.66
+ },
+ "clockSize": 0.6019,
+ "clockAnchor": "0.0,1.0",
+ "grid": 7,
+ "gridDown": 13,
+ "wallFocus": 0,
+ "wallFx": {
+  "Dark": 0,
+  "Blur": 0,
+  "Mono": 0,
+  "Grain": 0,
+  "Dreamy": 0,
+  "Tint": 0,
+  "Glass": 0
+ },
+ "wallLight": 0,
+ "nowPlayingSize": 1,
+ "lyricsSize": 1,
+ "nowPlayingStyle": -1,
+ "nowPlayingFont": -1,
+ "nowPlayingWidth": 1,
+ "nowPlayingHeight": 1,
+ "lyricsFont": -1,
+ "lyricsStyle": 0,
+ "lyricsTone": "Text",
+ "lyricsWeight": -1,
+ "lyricsWidth": 1,
+ "lyricsHeight": 1,
+ "min_design": 1,
+ "groups": [
+  {
+   "name": "",
+   "items": [
+    "app:1",
+    "app:2",
+    "app:3",
+    "app:4",
+    "app:5"
+   ],
+   "at": "0.167,0.167",
+   "nameStep": 0,
+   "form": "Names",
+   "tint": "Ink",
+   "columns": 4,
+   "spread": 6
+  }
+ ]
+}

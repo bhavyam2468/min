@@ -1,0 +1,26 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+# test runs (see AGENTS.md)
+logs/
+.kotlin/
+.claude/
+# the release key and its password: whoever publishes min keeps their own
+keystore.properties
+*.jks
+*.keystore
+# the product film and its tools live beside the app, not in it
+film/
+pressing/
+# working notes, kept on the maintainer's machine
+.orchestra/
+docs/T1-report.md
+docs/recon.md
+docs/research.md
+docs/superpowers/
